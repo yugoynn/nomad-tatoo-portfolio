@@ -57,10 +57,10 @@ export default function Footer() {
         <p>{studio.notice}</p>
       </div>
 
-      {images.archCredit && (
+      {images.studioCredit && (
         <p className="footer-credit">
-          Foto do estúdio: <a href={images.archCredit.url} target="_blank" rel="noopener noreferrer">{images.archCredit.author}</a>,{' '}
-          <a href={images.archCredit.licenseUrl} target="_blank" rel="noopener noreferrer">{images.archCredit.license}</a>, recortada e recolorida.
+          Foto do estúdio: <a href={images.studioCredit.url} target="_blank" rel="noopener noreferrer">{images.studioCredit.author}</a>,{' '}
+          <a href={images.studioCredit.licenseUrl} target="_blank" rel="noopener noreferrer">{images.studioCredit.license}</a>, recortada e recolorida.
         </p>
       )}
     </footer>

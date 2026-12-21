@@ -25,9 +25,6 @@ export function Defs() {
           <feFuncB type="table" tableValues=".065 .13 .2 .18 .3" />
         </feComponentTransfer>
       </filter>
-      <clipPath id="arch" clipPathUnits="objectBoundingBox">
-        <path d="M0 1V.4C0 .22 .28 .1 .5 0 .72 .1 1 .22 1 .4V1Z" />
-      </clipPath>
     </svg>
   )
 }

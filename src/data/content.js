@@ -26,10 +26,10 @@ export const images = {
   hero: '/fotos/capa-2880.webp',
   heroSet: '/fotos/capa-1440.webp 1440w, /fotos/capa-2880.webp 2880w',
   heroMobile: '/fotos/capa-celular.webp',
-  // Foto do arco em "Sobre o estúdio"
-  arch: '/fotos/estudio.webp',
+  // Foto de "Sobre o estúdio"
+  studio: '/fotos/estudio.webp',
   // A licença desta foto exige o crédito, que aparece no rodapé. Ao trocar a foto, apague esta linha.
-  archCredit: {
+  studioCredit: {
     author: 'Jake Cvnningham',
     url: 'https://commons.wikimedia.org/wiki/File:Zoe_in_Tattoo_Parlor_Magazine_Street_New_Orleans.jpg',
     license: 'CC BY 2.0',

@@ -75,9 +75,9 @@ button { cursor: pointer; }
 /* Sobre */
 .about { position: relative; margin-top: calc(var(--word) * .24); display: grid; justify-items: center; padding: 3rem var(--gutter) var(--space); text-align: center; }
 .about-star { width: 34px; color: var(--stone); }
-.arch { width: clamp(170px, 17vw, 250px); aspect-ratio: .5; margin: 2.25rem 0 2.5rem; clip-path: url(#arch); overflow: hidden; }
-.arch img { transition: scale .9s var(--ease); }
-.arch:hover img { scale: 1.05; }
+.studio-photo { width: 57%; aspect-ratio: 3 / 2; margin: 2.25rem 0 2.5rem; overflow: hidden; outline: 1px solid var(--stone); outline-offset: 9px; }
+.studio-photo img { transition: scale .9s var(--ease); }
+.studio-photo:hover img { scale: 1.05; }
 .about .title { max-width: 13em; margin: .9rem 0 1.4rem; }
 .tracery { position: absolute; top: 1.6rem; width: clamp(130px, 21vw, 320px); height: calc(100% - 1.6rem); left: var(--gutter); }
 .tracery.right { left: auto; right: var(--gutter); scale: -1 1; }
@@ -201,7 +201,8 @@ form .btn { justify-self: start; }
   .nav-links .nav-cta { color: var(--ember); }
 
   .about { padding-top: 2.5rem; }
-  .tracery { width: 90px; height: 26rem; opacity: .6; }
+  .studio-photo { width: calc(100% - 18px); }
+  .tracery { display: none; }
   .cards { grid-template-columns: 1fr; gap: 2.75rem; }
   .card .gem, .card:last-child .gem.end { display: none; }
   .card-frame { aspect-ratio: 1; }
