@@ -1,4 +1,4 @@
-import { formatPhone, studio, whatsappUrl } from '../data/content.js'
+import { formatPhone, images, studio, whatsappUrl } from '../data/content.js'
 import { Star } from './Ornaments.jsx'
 
 const LINKS = [
@@ -56,6 +56,13 @@ export default function Footer() {
         <Star />
         <p>{studio.notice}</p>
       </div>
+
+      {images.archCredit && (
+        <p className="footer-credit">
+          Foto do estúdio: <a href={images.archCredit.url} target="_blank" rel="noopener noreferrer">{images.archCredit.author}</a>,{' '}
+          <a href={images.archCredit.licenseUrl} target="_blank" rel="noopener noreferrer">{images.archCredit.license}</a>, recortada e recolorida.
+        </p>
+      )}
     </footer>
   )
 }

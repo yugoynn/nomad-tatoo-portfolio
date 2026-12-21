@@ -8,7 +8,7 @@ export default function About() {
       <Tracery side="right" />
       <Star className="about-star" />
       <div className="arch">
-        <img className="duo" src={images.arch} alt="Luz atravessando a janela de uma ruína gótica" loading="lazy" />
+        <img className="duo" src={images.arch} alt="Sala de um estúdio de tatuagem, com sofá antigo, espelho e desenhos emoldurados" loading="lazy" />
       </div>
       <p className="label">Sobre o estúdio</p>
       <h2 className="title" id="estudio-t">Desenho feito à mão, marcado para ficar</h2>

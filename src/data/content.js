@@ -26,8 +26,15 @@ export const images = {
   hero: '/fotos/capa-2880.webp',
   heroSet: '/fotos/capa-1440.webp 1440w, /fotos/capa-2880.webp 2880w',
   heroMobile: '/fotos/capa-celular.webp',
-  // Ruína gótica: StockSnap, CC0, carregada do site deles
-  arch: 'https://cdn.stocksnap.io/img-thumbs/960w/SCO7CPO2RZ.jpg',
+  // Foto do arco em "Sobre o estúdio"
+  arch: '/fotos/estudio.webp',
+  // A licença desta foto exige o crédito, que aparece no rodapé. Ao trocar a foto, apague esta linha.
+  archCredit: {
+    author: 'Jake Cvnningham',
+    url: 'https://commons.wikimedia.org/wiki/File:Zoe_in_Tattoo_Parlor_Magazine_Street_New_Orleans.jpg',
+    license: 'CC BY 2.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+  },
 }
 
 export const steps = [
